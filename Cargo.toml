@@ -47,4 +47,4 @@ opt-level = 3
 codegen-units = 1
 
 [target.'cfg(all(target_env = "musl", target_pointer_width = "64"))'.dependencies]
-tikv-jemallocator = "0.7.0"
+tikv-jemallocator = "0.8.0"
