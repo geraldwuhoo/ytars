@@ -126,7 +126,7 @@ lint:format:
 build:container:
   stage: build
   image:
-    name: quay.io/buildah/stable:v1.46.1@sha256:c3d8e60abb6f380a8b15ef533f6a90a379458502c17b84c385ac12c551da32ad
+    name: quay.io/buildah/stable:v1.46.1@sha256:b71d97f773bb6f3d7d806aa37e6bee9736a4766e5b86f98cd12f637d020dff11
   variables:
     STORAGE_DRIVER: overlay
     # Native overlay; the image defaults to fuse-overlayfs, which needs /dev/fuse
